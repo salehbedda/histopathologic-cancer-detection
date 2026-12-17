@@ -109,8 +109,8 @@ The saved conclusion records 660 true positives, 751 true negatives, 47 false po
 ## Getting started
 
 ```bash
-git clone https://github.com/salehbedda/histopathologic_cancer_detector.git
-cd histopathologic_cancer_detector
+git clone https://github.com/salehbedda/histopathologic-cancer-detection.git
+cd histopathologic-cancer-detection
 python -m venv .venv
 ```
 
