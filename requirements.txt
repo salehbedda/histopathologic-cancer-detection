@@ -1,0 +1,14 @@
+# Proposed environment for Python 3.11; not execution-tested.
+# Exact historical TensorFlow/Keras versions are unknown.
+tensorflow==2.16.1
+keras>=3,<4
+numpy>=1.23.5,<2
+pandas>=1.5,<3
+scikit-image>=0.21,<1
+scikit-learn>=1.2,<2
+matplotlib>=3.7,<4
+seaborn>=0.12,<1
+livelossplot>=0.5,<0.6
+pydot>=1.4,<2
+jupyter>=1,<2
+# Optional system dependency for architecture plots: Graphviz.

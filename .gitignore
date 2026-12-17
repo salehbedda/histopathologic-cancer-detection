@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Raw and generated datasets
+/Code/train/
+/Code/test/
+/Code/training/
+/Code/validation/
+/Code/train_labels.csv
+/Code/sample_submission.csv
+/data/
+
+# Generated model and experiment files
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+/Code/training_logs.csv
+/Code/model_summary.txt
+/Code/model_plot.png
+/Code/training.png
+/Code/validation.png
+/Code/roc.png
+/Code/kaggle_submission.csv
+/artifacts/
+
+# System and IDE
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
